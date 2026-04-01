@@ -1,0 +1,51 @@
+body {
+    background: url(imagens/Lago.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: none, scroll;
+}
+
+
+
+.container {
+    /* border: 2px solid #ccc;*/
+    margin: 0 auto;
+    width: 720px;
+    justify-items: center;
+}
+
+.lugares {
+    border: 2px soli green;
+    width: 740px;
+}
+
+.lugar {
+    border: 1px solid #ccc;
+    background-color: rgb(231, 212, 201);
+    border-color: #ccc #999 #888;
+    margin-bottom: 20px;
+    padding: 10px;
+    justify-items: center;
+
+}
+
+.conteudo {
+    display: flex;
+    align-items: center;
+    /* alinha verticalmente*/
+    gap: 20px;
+    /*espaço entre imagem e texto*/
+}
+
+.conteudo img {
+    width: 35%;
+    /*ajuste como quiser*/
+    height: auto;
+    border-radius: 10px;
+}
+
+.conteudo p {
+    margin: 0;
+    font-size: 20px;
+    text-align: justify;
+}
